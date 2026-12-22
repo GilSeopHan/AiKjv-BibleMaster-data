@@ -2,11 +2,11 @@
 
 AiKjvplus 종합 성경 연구 자료 배포 및 자동 업데이트
 
-## 자료 버전 4
+## 자료 버전 5
 
 226개 문답과 226개 학습 노트를 담은 독립 작성판입니다. 각 문답은 한킹2를 읽을 때 살펴볼 성구 주소, 문맥 요지, AI 보충 설명을 제공합니다. 성경 번역문이나 외부 주석 원문을 수록하지 않습니다. 성구 주소 확인과 교리 승인은 구분됩니다. 이 자료는 교리 승인 대기 상태의 학습 참고 자료입니다.
 
-[최신 버전 정보](https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/main/version.json) · [이번 버전의 파일 정보](https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v4/manifest.json) · [이용 범위](LICENSE.md)
+[최신 버전 정보](https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/main/version.json) · [이번 버전의 파일 정보](https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v5/manifest.json) · [이용 범위](LICENSE.md)
 
 ### Android 연동
 
