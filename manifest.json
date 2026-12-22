@@ -1,32 +1,32 @@
 {
-  "version": 8,
-  "tag": "data-v8",
+  "version": 9,
+  "tag": "data-v9",
   "installable": true,
   "updated": "2026-12-23",
-  "manifest_url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v8/manifest.json",
+  "manifest_url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v9/manifest.json",
   "sha256": {
-    "qna.sqlite": "04b9651498e25a893d2aaeaaebd4b251a00398c9bb8a6a3fc16ba7720802d514",
-    "research-search.sqlite": "4044b9a31a4fb4dcef8af05b1170217ba093eaa989a46aa313dcbb9ac3a2bd7d"
+    "qna.sqlite": "72e0e7ce0c0048892fcfa130f7663cc9acbc2a3e30e25f1e92d3712d23df0a11",
+    "research-search.sqlite": "1dbb6bf2bf84396770dcee59faacc639401fb73928d821b3ad8beb8e4c1f8314"
   },
   "channel": "independent",
   "files": {
     "qna.sqlite": {
-      "questions": 296,
-      "answers": 296,
-      "sources": 296,
+      "questions": 318,
+      "answers": 318,
+      "sources": 318,
       "aliases": 140,
-      "references": 308,
-      "url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v8/qna.sqlite",
-      "bytes": 1839104,
-      "sha256": "04b9651498e25a893d2aaeaaebd4b251a00398c9bb8a6a3fc16ba7720802d514",
+      "references": 330,
+      "url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v9/qna.sqlite",
+      "bytes": 1982464,
+      "sha256": "72e0e7ce0c0048892fcfa130f7663cc9acbc2a3e30e25f1e92d3712d23df0a11",
       "schema_version": 3
     },
     "research-search.sqlite": {
-      "notes": 296,
-      "paragraphs": 888,
-      "url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v8/research-search.sqlite",
-      "bytes": 933888,
-      "sha256": "4044b9a31a4fb4dcef8af05b1170217ba093eaa989a46aa313dcbb9ac3a2bd7d",
+      "notes": 318,
+      "paragraphs": 954,
+      "url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v9/research-search.sqlite",
+      "bytes": 1007616,
+      "sha256": "1dbb6bf2bf84396770dcee59faacc639401fb73928d821b3ad8beb8e4c1f8314",
       "schema_version": 1
     }
   }
