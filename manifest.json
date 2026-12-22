@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "tag": "data-v2",
+  "installable": true,
+  "updated": "2026-12-22",
+  "manifest_url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v2/manifest.json",
+  "sha256": {
+    "qna.sqlite": "9355b3d5af589d5e1fa1046be36fdf1528051bf1ece0fd0d13b91a8edd75af08",
+    "research-search.sqlite": "ea8b778c07e9cc21b03a51d667ba056d76e3463f9ac565cbcea185f277871d60"
+  },
+  "channel": "independent",
+  "files": {
+    "qna.sqlite": {
+      "questions": 80,
+      "answers": 80,
+      "sources": 80,
+      "aliases": 140,
+      "references": 91,
+      "url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v2/qna.sqlite",
+      "bytes": 634880,
+      "sha256": "9355b3d5af589d5e1fa1046be36fdf1528051bf1ece0fd0d13b91a8edd75af08",
+      "schema_version": 3
+    },
+    "research-search.sqlite": {
+      "notes": 80,
+      "paragraphs": 240,
+      "url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v2/research-search.sqlite",
+      "bytes": 327680,
+      "sha256": "ea8b778c07e9cc21b03a51d667ba056d76e3463f9ac565cbcea185f277871d60",
+      "schema_version": 1
+    }
+  }
+}
