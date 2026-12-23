@@ -1,11 +1,11 @@
 {
-  "version": 12,
-  "tag": "data-v12",
+  "version": 13,
+  "tag": "data-v13",
   "installable": true,
   "updated": "2026-12-23",
-  "manifest_url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v12/manifest.json",
+  "manifest_url": "https://raw.githubusercontent.com/GilSeopHan/AiKjv-BibleMaster-data/data-v13/manifest.json",
   "sha256": {
-    "qna.sqlite": "01599cbfd0598f7abbb27f32a254a2749769baf59bc7763901dc9192497150f8",
-    "research-search.sqlite": "4979faa1c47d09b6de0200e33b3c694808b65cb6624d7184404fa0611150ecd8"
+    "qna.sqlite": "e9118480e52692fe08e879b68054f3e42f741a49064b5a1ce8c0a8bee8a94faf",
+    "research-search.sqlite": "d484fd42462c94cacda99652eb60082c1069ed643b34681ee06f12c219068e88"
   }
 }
