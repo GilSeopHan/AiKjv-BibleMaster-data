@@ -6305,3 +6305,7 @@ AI 보충 설명 · 요한복음은 성경을 상고하면서도 그리스도께
 서문은 번역이 완벽해야만 말씀을 전달할 수 있다는 생각을 반박하는 문맥에서 이전 번역을 논합니다. 이 역사적 진술과 특정 현대 번역의 무오성 판단은 구분해야 합니다. 사도행전 2장은 여러 언어로 들은 사건이며 번역판 전체의 평가표를 제시하지 않습니다.
 
 참고 · [The Translators to the Reader, 1611](https://www.ccel.org/bible/kjv/preface/pref8.htm)
+
+## data-v23 연구 문서 링크 색인
+
+선택한 공개 원문 4건의 제목과 출처 링크를 별도 SQLite 색인으로 제공합니다. 원문 본문은 수록하지 않았으며 재배포 권한은 미확인입니다. 기존 qna.sqlite 및 research-search.sqlite는 변경하지 않았습니다. 선택 색인 주소와 SHA-256은 manifest.json의 document_index에 있습니다.
